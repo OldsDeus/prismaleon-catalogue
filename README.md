@@ -1,42 +1,44 @@
 # Prismaléon Catalogue
 
-Un petit menu en jeu pour modifier les valeurs de tes jeux **solo hors ligne** (argent, ressources, vie…).
-Tu lances ton jeu, Prismaléon le reconnaît tout seul et ouvre son menu par-dessus.
+Salut 👋
 
-> ⚠️ **Jeux solo hors ligne uniquement.** Les jeux en ligne et les jeux protégés par un anti-triche sont
-> refusés, sans contournement : s'attacher à un tel jeu peut faire bannir ton compte.
+J'ai bricolé ce petit truc pour qu'on s'amuse avec nos jeux **solo**. En gros : tu lances ton jeu normalement, et
+Prismaléon ouvre un mini-menu par-dessus pour bidouiller ce que tu veux — l'argent, les ressources, la vie, ce genre
+de choses. Y a rien à régler, il reconnaît le jeu tout seul. Et si tu changes un truc qui te plaît pas, tout s'annule.
 
-## Télécharger
+![Prismaléon Catalogue](images/installation.png)
 
-Prends le dernier installateur dans **[Releases](../../releases/latest)** :
-`Installer-Prismaleon-Catalogue-<version>.exe`.
+## ⚠️ À lire quand même
 
-Un fichier `.sha256` l'accompagne : si tu veux vérifier que ton téléchargement est intact, compare son empreinte
-(dans PowerShell : `Get-FileHash Installer-Prismaleon-Catalogue-<version>.exe`).
+**C'est pour les jeux solo, hors ligne. Point.** Les jeux en ligne et ceux avec un anti-triche, je les ai bloqués
+exprès : y toucher pourrait faire bannir ton compte, et je veux pas être responsable de ça. Donc pas de League, pas
+de Valorant, No Man's Sky seulement en hors ligne, etc. L'appli vérifie et refuse d'elle-même, t'as pas à y penser.
 
-## Installer
+## Comment on l'installe
 
-Double-clic sur l'installateur, puis **Installer**.
+1. Va dans **[Releases](../../releases/latest)** et prends le fichier `Installer-Prismaleon-Catalogue-…exe`.
+2. Double-clique, puis **Installer**. Pas besoin d'être admin, ça s'installe juste pour toi.
+3. La première fois, Windows va faire le parano : **« Windows a protégé votre ordinateur »**. C'est normal, j'ai pas
+   payé pour « signer » le programme (ça coûte un bras). Clique sur **« Informations complémentaires »**, puis
+   **« Exécuter quand même »**. Ton antivirus peut râler aussi, même raison — un outil qui lit la mémoire des jeux,
+   forcément ça ressemble à de la triche.
 
-- Pas besoin d'être administrateur : il s'installe pour ton compte Windows.
-- Au premier lancement, Windows affiche **« Windows a protégé votre ordinateur »** (l'installateur n'est pas signé
-  par un éditeur payant) : clique sur **« Informations complémentaires »**, puis **« Exécuter quand même »**.
-- Un antivirus peut se méfier : un outil qui lit la mémoire des jeux ressemble à un outil de triche. C'est attendu.
+## Comment on joue
 
-## Jouer
+Lance ton jeu et ta partie. Le menu « Prismaléon Catalogue » s'ouvre tout seul.
+La touche **Fin** l'affiche ou le cache. (Faut juste que le jeu soit en fenêtré ou en « plein écran fenêtré ».)
 
-Lance ton jeu et ta partie. Le menu « Prismaléon Catalogue » s'ouvre tout seul. **Fin** affiche ou masque le menu.
-Le menu s'affiche par-dessus le jeu en mode fenêtré ou « plein écran fenêtré » (pas en plein écran exclusif).
+## Les jeux qui marchent déjà
 
-## Jeux pris en charge
+**Frostpunk** et **No Man's Sky** (en hors ligne) pour commencer. J'en rajoute au fur et à mesure que je les teste —
+et comme l'appli se met à jour toute seule, les nouveaux jeux arriveront directement chez toi, sans rien réinstaller.
 
-La liste grandit avec le temps. Chaque jeu est vérifié avant d'entrer dans le catalogue.
+## Pour l'enlever
 
-## Désinstaller
-
-Paramètres > Applications > Applications installées > Prismaléon Catalogue > Désinstaller.
-La désinstallation retire tout et envoie tes données à la Corbeille (récupérables tant que tu ne l'as pas vidée).
+Paramètres → Applications → **Prismaléon Catalogue** → Désinstaller. Ça nettoie tout, et tes réglages partent à la
+Corbeille au cas où tu changerais d'avis.
 
 ---
 
-Outil personnel, fourni tel quel, sans garantie. Le code source n'est pas public.
+<sub>Petit truc perso, offert gratos et sans garantie — si ça fait planter ton jeu, on reste potes 🙂.
+Tu peux vérifier que ton téléchargement est pas corrompu grâce au petit fichier `.sha256` à côté de l'installateur.</sub>
