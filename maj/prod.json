@@ -1,11 +1,11 @@
 {
   "edition": "catalogue",
   "canal": "prod",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "installateur": {
-    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.2/Installer-Prismaleon-Catalogue-0.5.2.exe",
-    "sha256": "0ab67af108bc1a54dc20a752a4288eba9ff3e4818f66ba42096789dd4ce8dbce"
+    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.3/Installer-Prismaleon-Catalogue-0.5.3.exe",
+    "sha256": "24f92907cdc7d139876259e59c3ed9819940419cc0d203d86d0853b2fd84ac4c"
   },
-  "notes": "Prismaléon Catalogue se met à jour tout seul, sans clic et sans fenêtre, jamais pendant un jeu.",
-  "date": "2026-11-27T15:19:22+01:00"
+  "notes": "Le menu s'ouvre sans prendre le clavier au jeu, sa croix le cache (Maj+X le fait revenir), un clic sur la bulle de mise à jour l'ouvre, et plusieurs corrections de sûreté.",
+  "date": "2026-11-27T20:21:38+01:00"
 }
