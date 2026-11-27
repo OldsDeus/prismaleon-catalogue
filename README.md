@@ -79,8 +79,9 @@ Prismaléon vérifie et refuse tout seul, tu n'as pas à y penser.
 **Ça peut abîmer ma partie ?** Chaque changement est noté avant d'être fait, et « Tout annuler » remet les valeurs
 d'origine. Mais par prudence, garde une copie de ta sauvegarde avant d'essayer sur un nouveau jeu.
 
-**J'ai une ancienne version.** Elle te propose la mise à jour avec une bulle : clique sur l'icône, puis
-« Mettre à jour ». À partir de la 0.5.2, plus besoin, tout se fait seul.
+**J'ai une 0.5.0 ou une 0.5.1.** Une bulle te propose la mise à jour : fais un **clic droit** sur l'icône
+Prismaléon près de l'horloge (si tu ne la vois pas, clique d'abord sur la petite flèche ^), choisis
+« Mettre à jour Prismaléon… », puis « Mettre à jour ». C'est la dernière fois : à partir de la 0.5.2, tout se fait seul.
 
 **Comment je l'enlève ?** Paramètres > Applications > Applications installées > Prismaléon Catalogue > Désinstaller.
 Tout part, et tes réglages vont à la Corbeille au cas où tu changerais d'avis.
