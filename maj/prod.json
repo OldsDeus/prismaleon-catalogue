@@ -1,0 +1,11 @@
+{
+  "edition": "catalogue",
+  "canal": "prod",
+  "version": "0.5.0",
+  "installateur": {
+    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.0/Installer-Prismaleon-Catalogue-0.5.0.exe",
+    "sha256": "bb778c649c068d84efa24aa2203817b817ba5d38b4e2cf7cbae4f152335a1235"
+  },
+  "notes": "Prismaléon Catalogue 0.5.0.",
+  "date": "2026-11-27T07:20:46+01:00"
+}
