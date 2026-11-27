@@ -1,0 +1,3 @@
+# Le flux signé doit rester octet pour octet tel que publié (pas de conversion des fins de ligne).
+maj/* -text
+*.png binary

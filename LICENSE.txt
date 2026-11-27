@@ -1,0 +1,31 @@
+PRISMALÉON — Licence propriétaire
+Copyright © 2026 OldsDeus. Tous droits réservés.
+
+Ce logiciel (« Prismaléon », y compris « Prismaléon Catalogue ») et son code source
+sont la propriété exclusive de OldsDeus.
+
+Il est mis à disposition GRATUITEMENT, « tel quel », sans aucune garantie, pour un
+usage strictement personnel avec des jeux SOLO joués HORS LIGNE.
+
+Sans l'autorisation écrite préalable de l'auteur, il est INTERDIT de :
+  - copier, reproduire, publier ou redistribuer le logiciel ou son code, en tout
+    ou en partie, par quelque moyen que ce soit ;
+  - décompiler, désassembler, désobfusquer ou pratiquer toute forme de
+    rétro-ingénierie ;
+  - modifier le logiciel ou en tirer des œuvres dérivées ;
+  - le vendre, le louer ou en faire une exploitation commerciale ;
+  - s'en attribuer la paternité, en tout ou en partie, ou en retirer les mentions
+    d'auteur.
+
+PATERNITÉ. L'auteur peut prouver à tout moment la paternité de ce logiciel au moyen
+d'une signature cryptographique intégrée aux binaires (filigrane de paternité),
+qu'aucun tiers ne peut reproduire sans la clé privée de l'auteur.
+
+AUCUNE GARANTIE. CE LOGICIEL EST FOURNI « TEL QUEL », SANS GARANTIE D'AUCUNE SORTE,
+EXPRESSE OU IMPLICITE. EN AUCUN CAS L'AUTEUR NE POURRA ÊTRE TENU RESPONSABLE D'UN
+QUELCONQUE DOMMAGE DÉCOULANT DE L'UTILISATION OU DE L'IMPOSSIBILITÉ D'UTILISER CE
+LOGICIEL.
+
+USAGE. Ce logiciel modifie la mémoire de jeux solo hors ligne. Les jeux en ligne et
+les jeux protégés par un anti-triche sont refusés par le logiciel lui-même : ne
+tentez jamais de contourner cette limite.
