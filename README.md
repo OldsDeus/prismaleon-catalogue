@@ -1,44 +1,96 @@
-# Prismaléon Catalogue
+<p align="center">
+  <img src="images/logo.png" width="128" alt="Logo de Prismaléon : un prisme qui décompose la lumière">
+</p>
 
-Salut 👋
+<h1 align="center">Prismaléon Catalogue</h1>
 
-J'ai bricolé ce petit truc pour qu'on s'amuse avec nos jeux **solo**. En gros : tu lances ton jeu normalement, et
-Prismaléon ouvre un mini-menu par-dessus pour bidouiller ce que tu veux — l'argent, les ressources, la vie, ce genre
-de choses. Y a rien à régler, il reconnaît le jeu tout seul. Et si tu changes un truc qui te plaît pas, tout s'annule.
+<p align="center">
+  <b>Des petites triches pour tes jeux solo.</b><br>
+  Tu lances ton jeu, un menu apparaît par-dessus, et c'est toi qui décides.
+</p>
 
-![Prismaléon Catalogue](images/installation.png)
-
-## ⚠️ À lire quand même
-
-**C'est pour les jeux solo, hors ligne. Point.** Les jeux en ligne et ceux avec un anti-triche, je les ai bloqués
-exprès : y toucher pourrait faire bannir ton compte, et je veux pas être responsable de ça. Donc pas de League, pas
-de Valorant, No Man's Sky seulement en hors ligne, etc. L'appli vérifie et refuse d'elle-même, t'as pas à y penser.
-
-## Comment on l'installe
-
-1. Va dans **[Releases](../../releases/latest)** et prends le fichier `Installer-Prismaleon-Catalogue-…exe`.
-2. Double-clique, puis **Installer**. Pas besoin d'être admin, ça s'installe juste pour toi.
-3. La première fois, Windows va faire le parano : **« Windows a protégé votre ordinateur »**. C'est normal, j'ai pas
-   payé pour « signer » le programme (ça coûte un bras). Clique sur **« Informations complémentaires »**, puis
-   **« Exécuter quand même »**. Ton antivirus peut râler aussi, même raison — un outil qui lit la mémoire des jeux,
-   forcément ça ressemble à de la triche.
-
-## Comment on joue
-
-Lance ton jeu et ta partie. Le menu « Prismaléon Catalogue » s'ouvre tout seul.
-La touche **Fin** l'affiche ou le cache. (Faut juste que le jeu soit en fenêtré ou en « plein écran fenêtré ».)
-
-## Les jeux qui marchent déjà
-
-**Frostpunk** et **No Man's Sky** (en hors ligne) pour commencer. J'en rajoute au fur et à mesure que je les teste —
-et comme l'appli se met à jour toute seule, les nouveaux jeux arriveront directement chez toi, sans rien réinstaller.
-
-## Pour l'enlever
-
-Paramètres → Applications → **Prismaléon Catalogue** → Désinstaller. Ça nettoie tout, et tes réglages partent à la
-Corbeille au cas où tu changerais d'avis.
+<p align="center">
+  <a href="../../releases/latest"><b>⬇️ Télécharger la dernière version</b></a>
+</p>
 
 ---
 
-<sub>Petit truc perso, offert gratos et sans garantie — si ça fait planter ton jeu, on reste potes 🙂.
-Tu peux vérifier que ton téléchargement est pas corrompu grâce au petit fichier `.sha256` à côté de l'installateur.</sub>
+Salut 👋
+
+J'ai bricolé ce truc pour qu'on s'amuse un peu plus sur nos jeux solo. Tu joues comme d'habitude, et quand tu veux
+un coup de pouce, tu fais apparaître le menu : plus de charbon, plus d'or, la vie au max… Un clic et c'est fait.
+Et si tu regrettes, **« Tout annuler »** remet tout comme avant.
+
+<p align="center">
+  <img src="images/menu.png" width="760" alt="Le menu de Prismaléon : des cartes Vie et Or avec des boutons MAX, GELER, +1 000 et +10 000">
+  <br><sub>Le vrai menu, ici branché sur le petit programme d'entraînement fourni avec Prismaléon.</sub>
+</p>
+
+## 🎮 Les jeux qui marchent
+
+- ❄️ **Frostpunk** : charbon, bois, acier, nourriture, plats cuisinés, noyaux de vapeur.
+- 🚀 **No Man's Sky** : unités, nanites, vif-argent. *En hors ligne : coupe le multijoueur dans les options du jeu.*
+
+J'en rajoute dès que j'en ai testé un nouveau. Ils arrivent tout seuls chez toi, rien à réinstaller.
+
+## ⚡ En 30 secondes
+
+1. **Télécharge** `Installer-Prismaleon-Catalogue-….exe` dans les [Releases](../../releases/latest).
+2. **Double-clic**, puis **Installer**. Pas besoin d'être admin.
+3. **Lance ton jeu.** Prismaléon le reconnaît tout seul et ouvre son menu.
+
+Ensuite, une seule touche à retenir : **Maj + X** pour cacher ou faire revenir le menu.
+Il s'affiche par-dessus le jeu en mode fenêtré ou « plein écran fenêtré ».
+
+<details>
+<summary><b>Windows ou ton antivirus râle au premier lancement ? C'est normal, clique ici.</b></summary>
+
+<br>
+
+Je n'ai pas payé pour « signer » le programme (ça coûte un bras), et un outil qui touche à la mémoire d'un jeu
+ressemble forcément à de la triche pour un antivirus. Ce n'est pas un virus : WeMod ou Cheat Engine ont le même souci.
+
+- **Fenêtre bleue « Windows a protégé votre ordinateur »** : clique sur « Informations complémentaires », puis
+  « Exécuter quand même ».
+- **Le fichier disparaît (« menace détectée »)** : ouvre ton antivirus, va dans la Quarantaine, et choisis
+  Restaurer ou Autoriser.
+  - Bitdefender : Protection > Antivirus > Quarantaine > Restaurer.
+  - Windows Defender : Sécurité Windows > Protection contre les virus et menaces > Historique de la protection > Autoriser.
+
+</details>
+
+## 🔄 Les mises à jour ? Rien à faire
+
+Prismaléon se met à jour tout seul, sans fenêtre, et **jamais pendant que tu joues** : il attend que tu fermes le jeu.
+Une petite bulle près de l'horloge te dit quand c'est fait. Tu préfères décider toi-même ? Clic droit sur l'icône,
+puis décoche « Mises à jour automatiques ».
+
+## 🛑 Une seule règle : solo et hors ligne
+
+Les jeux en ligne et ceux avec un anti-triche sont **bloqués exprès** : y toucher pourrait faire bannir ton compte,
+et je ne veux pas être responsable de ça. Pas de League, pas de Valorant, et No Man's Sky seulement hors ligne.
+Prismaléon vérifie et refuse tout seul, tu n'as pas à y penser.
+
+<details>
+<summary><b>Les petites questions</b></summary>
+
+<br>
+
+**Ça peut abîmer ma partie ?** Chaque changement est noté avant d'être fait, et « Tout annuler » remet les valeurs
+d'origine. Mais par prudence, garde une copie de ta sauvegarde avant d'essayer sur un nouveau jeu.
+
+**J'ai une ancienne version.** Elle te propose la mise à jour avec une bulle : clique sur l'icône, puis
+« Mettre à jour ». À partir de la 0.5.2, plus besoin, tout se fait seul.
+
+**Comment je l'enlève ?** Paramètres > Applications > Applications installées > Prismaléon Catalogue > Désinstaller.
+Tout part, et tes réglages vont à la Corbeille au cas où tu changerais d'avis.
+
+**Comment vérifier que le fichier vient bien de moi ?** Chaque version a un petit fichier `.sha256` à côté de
+l'installateur. Dans PowerShell, `Get-FileHash` sur l'installateur doit donner exactement le même code.
+Et au moindre doute, écris-moi.
+
+</details>
+
+---
+
+<p align="center"><sub>Fait maison par OldsDeus, offert gratos et sans garantie. Si ça fait planter ton jeu, on reste potes 🙂</sub></p>
