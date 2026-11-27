@@ -1,11 +1,11 @@
 {
   "edition": "catalogue",
   "canal": "prod",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "installateur": {
-    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.1/Installer-Prismaleon-Catalogue-0.5.1.exe",
-    "sha256": "5db544da36ba1d235b69fd093e45d530c66d9729bee48fb237624161346b7286"
+    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.2/Installer-Prismaleon-Catalogue-0.5.2.exe",
+    "sha256": "0ab67af108bc1a54dc20a752a4288eba9ff3e4818f66ba42096789dd4ce8dbce"
   },
-  "notes": "Nouvelle touche pour afficher ou masquer le menu en jeu : Maj+X (au lieu de Fin).",
-  "date": "2026-11-27T11:21:38+01:00"
+  "notes": "Prismaléon Catalogue se met à jour tout seul, sans clic et sans fenêtre, jamais pendant un jeu.",
+  "date": "2026-11-27T15:19:22+01:00"
 }
