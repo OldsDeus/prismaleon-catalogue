@@ -1,11 +1,11 @@
 {
   "edition": "catalogue",
   "canal": "prod",
-  "version": "0.5.5",
+  "version": "0.6.0",
   "installateur": {
-    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.5/Installer-Prismaleon-Catalogue-0.5.5.exe",
-    "sha256": "831b2569ad53b944342988b0d8f8cfea42e5fd9dde8129d70121b5800612a7f3"
+    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.6.0/Installer-Prismaleon-Catalogue-0.6.0.exe",
+    "sha256": "2cbb29f90a5a38199be74f93beea4ad1c4c8d1438d6905171a4c20316afb5c16"
   },
-  "notes": "Frostpunk : deux nouvelles lignes, les prothèses et les corps.",
-  "date": "2026-11-28T11:51:59+01:00"
+  "notes": "No Man's Sky : ressources de l'exocombinaison (carbone, ferrite, oxygène, sodium…), survie, protection et laser.",
+  "date": "2026-11-28T15:46:22+01:00"
 }
