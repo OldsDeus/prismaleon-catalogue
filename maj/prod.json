@@ -1,11 +1,11 @@
 {
   "edition": "catalogue",
   "canal": "prod",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "installateur": {
-    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.4/Installer-Prismaleon-Catalogue-0.5.4.exe",
-    "sha256": "b6db5156e4ff2a73559bd53b8e8d63d071c3f58572ced152adea1dba5263b8ca"
+    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.5.5/Installer-Prismaleon-Catalogue-0.5.5.exe",
+    "sha256": "831b2569ad53b944342988b0d8f8cfea42e5fd9dde8129d70121b5800612a7f3"
   },
-  "notes": "« Jeux pris en charge » (clic droit sur l'icône) montre maintenant l'affiche de chaque jeu.",
-  "date": "2026-11-27T22:07:58+01:00"
+  "notes": "Frostpunk : deux nouvelles lignes, les prothèses et les corps.",
+  "date": "2026-11-28T11:51:59+01:00"
 }
