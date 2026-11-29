@@ -1,11 +1,11 @@
 {
   "edition": "catalogue",
   "canal": "prod",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "installateur": {
-    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.6.1/Installer-Prismaleon-Catalogue-0.6.1.exe",
-    "sha256": "52d5764a3c558c4b4dbf3495d44bd4eb59c191cf4969f6ba5091de66f04b333d"
+    "url": "https://github.com/OldsDeus/prismaleon-catalogue/releases/download/v0.6.2/Installer-Prismaleon-Catalogue-0.6.2.exe",
+    "sha256": "a0729e73e1178c403d8baa97dc4049b39bcf354846af101d8c65aeb5567b2c8b"
   },
-  "notes": "Sunset Motel entre au catalogue : l'argent du motel. Et une sûreté de plus : pendant le chargement d'une partie, Prismaléon attend que le jeu ait fini avant d'écrire quoi que ce soit.",
-  "date": "2026-11-29T10:49:56+01:00"
+  "notes": "Manor Lords entre au catalogue : richesse régionale, trésorerie, influence du seigneur, et un stock minimum pour chaque marchandise de tes entrepôts.",
+  "date": "2026-11-29T18:32:35+01:00"
 }
